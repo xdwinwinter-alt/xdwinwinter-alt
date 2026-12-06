@@ -1,4 +1,4 @@
-### Hi, I'm XD_WIN
+### Hi, I'm Ahmed Ayoub
 
 I build small AI systems from scratch to understand how they actually work, then make them clickable.
 
