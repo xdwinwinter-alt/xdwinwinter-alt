@@ -1,13 +1,5 @@
 ### Hi, I'm Ahmed Ayoub
 
-![Python](https://img.shields.io/badge/Python-3.14-3776AB?logo=python&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-from%20scratch-013243?logo=numpy&logoColor=white)
-![Accuracy](https://img.shields.io/badge/test%20accuracy-97.87%25-brightgreen)
-![Snake](https://img.shields.io/badge/snake%20score-18.71%20apples-brightgreen)
-![License](https://img.shields.io/badge/license-MIT-blue)
-![Demo](https://img.shields.io/badge/live%20demo-online-success?logo=githubpages&logoColor=white)
-![CI](https://github.com/xdwinwinter-alt/digits-from-scratch/actions/workflows/verify.yml/badge.svg)
-
 I build small AI systems from scratch to understand how they actually work, then make them clickable.
 
 **Projects I've built:**
