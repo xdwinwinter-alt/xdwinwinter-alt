@@ -5,6 +5,7 @@
 ![Accuracy](https://img.shields.io/badge/test%20accuracy-97.87%25-brightgreen)
 ![License](https://img.shields.io/badge/license-MIT-blue)
 ![Demo](https://img.shields.io/badge/live%20demo-online-success?logo=githubpages&logoColor=white)
+![CI](https://github.com/xdwinwinter-alt/digits-from-scratch/actions/workflows/verify.yml/badge.svg)
 
 I build small AI systems from scratch to understand how they actually work, then make them clickable.
 
